@@ -1,1 +1,1 @@
-### [CSS Footer固定底部处理](https://github.com/junruchen/junruchen.github.io/wiki/CSS-Footer%E5%9B%BA%E5%AE%9A%E6%B5%8F%E8%A7%88%E5%99%A8%E5%BA%95%E9%83%A8%E4%B8%8E%E5%9B%BA%E5%AE%9A%E9%A1%B5%E9%9D%A2%E5%BA%95%E9%83%A8%E7%9A%84%E5%AE%9E%E7%8E%B0)
+##### [CSS Footer固定底部处理](https://github.com/junruchen/junruchen.github.io/wiki/CSS-Footer%E5%9B%BA%E5%AE%9A%E6%B5%8F%E8%A7%88%E5%99%A8%E5%BA%95%E9%83%A8%E4%B8%8E%E5%9B%BA%E5%AE%9A%E9%A1%B5%E9%9D%A2%E5%BA%95%E9%83%A8%E7%9A%84%E5%AE%9E%E7%8E%B0)
